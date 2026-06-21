@@ -1,0 +1,11 @@
+dataset,task,succ_num,total_num,succ_rate,file
+wormbaby1___ta_lingbot_wan_merged,hanging_mug,6.0,33.0,0.18181818181818182,/root/workspace/lishan/results/raw/wormbaby1___ta_lingbot_wan_merged/stseed-10000/metrics/hanging_mug/res.json
+wormbaby1___ta_lingbot_wan_merged,move_stapler_pad,10.0,84.0,0.11904761904761904,/root/workspace/lishan/results/raw/wormbaby1___ta_lingbot_wan_merged/stseed-10000/metrics/move_stapler_pad/res.json
+wormbaby1___ta_lingbot_wan_merged,open_microwave,16.0,32.0,0.5,/root/workspace/lishan/results/raw/wormbaby1___ta_lingbot_wan_merged/stseed-10000/metrics/open_microwave/res.json
+wormbaby1___ta_lingbot_wan_merged,put_bottles_dustbin,15.0,28.0,0.5357142857142857,/root/workspace/lishan/results/raw/wormbaby1___ta_lingbot_wan_merged/stseed-10000/metrics/put_bottles_dustbin/res.json
+wormbaby1___ta_lingbot_wan_merged,turn_switch,53.0,100.0,0.53,/root/workspace/lishan/results/raw/wormbaby1___ta_lingbot_wan_merged/stseed-10000/metrics/turn_switch/res.json
+wormbaby1___va_lingbot_wan_merged,hanging_mug,7.0,31.0,0.22580645161290322,/root/workspace/lishan/results/raw/wormbaby1___va_lingbot_wan_merged/stseed-10000/metrics/hanging_mug/res.json
+wormbaby1___va_lingbot_wan_merged,move_stapler_pad,16.0,97.0,0.16494845360824742,/root/workspace/lishan/results/raw/wormbaby1___va_lingbot_wan_merged/stseed-10000/metrics/move_stapler_pad/res.json
+wormbaby1___va_lingbot_wan_merged,open_microwave,12.0,27.0,0.4444444444444444,/root/workspace/lishan/results/raw/wormbaby1___va_lingbot_wan_merged/stseed-10000/metrics/open_microwave/res.json
+wormbaby1___va_lingbot_wan_merged,put_bottles_dustbin,20.0,32.0,0.625,/root/workspace/lishan/results/raw/wormbaby1___va_lingbot_wan_merged/stseed-10000/metrics/put_bottles_dustbin/res.json
+wormbaby1___va_lingbot_wan_merged,turn_switch,51.0,100.0,0.51,/root/workspace/lishan/results/raw/wormbaby1___va_lingbot_wan_merged/stseed-10000/metrics/turn_switch/res.json
